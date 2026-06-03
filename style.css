@@ -1,0 +1,20 @@
+#titulo-h1{
+    color: whitesmoke;
+    font-family: cursive;
+}
+#titulo-h2{
+    color: whitesmoke;
+    font-family: monospace;
+}
+#conteo{
+    color: chartreuse;
+    font-family: monospace;
+}
+.boton{
+    background-color: chocolate;
+    font-family: monospace;
+}
+.boton2{
+    background-color: aqua;
+    font-family: monospace;
+}
